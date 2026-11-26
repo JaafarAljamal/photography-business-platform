@@ -1,428 +1,431 @@
 <mxfile host="Electron">
   <diagram name="05-c4-component.drawio" id="WNWUssBZFgS6xnwyZRdC">
-    <mxGraphModel dx="1099" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1012" dy="621" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <object placeholders="1" c4Name="Laravel Web Application" c4Type="ContainerScopeBoundary" c4Application="Laravel, PHP, Blade, Tailwind CSS, JavaScript" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-5">
-          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=#ffffcc;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="1080" width="1040" x="40" y="40" as="geometry" />
+          <mxCell parent="1" style="rounded=1;fontSize=18;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=#FFFDE7;strokeColor=#B7A94B;strokeWidth=2;fontColor=#333333;fontStyle=bold;labelBackgroundColor=none;align=left;verticalAlign=top;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=0;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=0;resizable=0;deletable=0;locked=1;" vertex="1">
+            <mxGeometry height="1080" width="1040" x="40" y="42" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Public Experience" c4Type="Container" c4Description="Presents portfolio, services, packages, business information, inquiry forms, and booking request forms." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-7">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="620" y="140" as="geometry" />
+        <object placeholders="1" c4Name="Photographer Administration" c4Type="Component" c4Description="Provides the photographer&#39;s interface for managing business operations." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" c4Technology="Administrative interface" id="qdMj3zv2a6kM0QIaAu3Q-8">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelBackgroundColor=none;fillColor=#1976D2;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#0D47A1;strokeWidth=2;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="300" x="620" y="134" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Photographer Administration" c4Type="Container" c4Description="Provides the photographer&#39;s interface for managing business operations." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-8">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="260" y="140" as="geometry" />
+        <object placeholders="1" c4Name="Portfolio Management" c4Type="Bounded Context" c4Description="Manages portfolio albums and published portfolio content." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-9">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="80" y="457" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Portfolio &amp; Catalog Management" c4Type="Container" c4Description="Manages portfolio content, photography services, and packages." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-9">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="80" y="400" as="geometry" />
+        <object placeholders="1" c4Name="Services &amp; Packages" c4Type="Bounded Context" c4Description="Manages photography services, packages, and package composition." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-10">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="440" y="457" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Inquiry Management" c4Type="Container" c4Description="Records and manages inquiries independently of booking requests." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-10">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="440" y="400" as="geometry" />
+        <object placeholders="1" c4Name="Business Information" c4Type="Bounded Context" c4Description="Manages the photographer&#39;s business profile and public business information." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-11">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="800" y="457" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Client Management" c4Type="Container" c4Description="Maintains client information associated with booking requests and business activities." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-11">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="800" y="400" as="geometry" />
+        <object placeholders="1" c4Name="Client Management" c4Type="Bounded Context" c4Description="Maintains client information and client-related business records." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-13">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="440" y="697" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Booking Management" c4Type="Container" c4Description="Coordinates booking lifecycle transitions and evaluates booking confirmation and completion conditions." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-13">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#1d83af;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="440" y="640" as="geometry" />
+        <object placeholders="1" c4Name="Inquiry Management" c4Type="Bounded Context" c4Description="Records and manages inquiries independently of booking requests." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-14">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="80" y="697" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Photography Session Management" c4Type="Container" c4Description="Manages the scheduling and progress of sessions associated with a booking." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-14">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="80" y="640" as="geometry" />
+        <object placeholders="1" c4Name="Booking Management" c4Type="Bounded Context" c4Description="Manages booking requests, booking agreements, lifecycle transitions, and associated photography sessions." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-15">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="800" y="697" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Payment Management" c4Type="Container" c4Description="Records payments, supports manual confirmation, and calculates outstanding balances." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-15">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="800" y="640" as="geometry" />
+        <object placeholders="1" c4Name="Payment Management" c4Type="Bounded Context" c4Description="Records and confirms payments, manages refunds, and owns the financial position projection." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-16">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="800" y="937" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Invoice Management" c4Type="Container" c4Description="Generates and maintains invoice records associated with confirmed payments." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-16">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="80" y="880" as="geometry" />
+        <object placeholders="1" c4Name="Invoice Management" c4Type="Bounded Context" c4Description="Generates and maintains one invoice for each individually confirmed payment." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-17">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="440" y="937" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="Notification Management" c4Type="Container" c4Description="Coordinates supported email notifications and invoice delivery requests." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-17">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="440" y="880" as="geometry" />
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Name="Authentication &amp; Authorization" c4Type="Container" c4Description="Protects restricted operations through authentication and access-control rules." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-18">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="800" y="880" as="geometry" />
+        <object placeholders="1" c4Name="Notification Management" c4Type="Bounded Context" c4Description="Coordinates notification creation and delivery requests." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-18">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#26A0C9;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#087EA4;metaEdit=1;resizable=1;strokeWidth=1.5;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="250" x="80" y="937" as="geometry" />
           </mxCell>
         </object>
         <object placeholders="1" c4Name="MySQL" c4Type="Container" c4Technology="MySQL" c4Description="Relational database for persistent business data." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-19">
-          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;" vertex="1">
-            <mxGeometry height="120" width="240" x="1280" y="400" as="geometry" />
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#455A64;fontSize=13;fontColor=#ffffff;align=center;strokeColor=#263238;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=0;direction=east;" vertex="1">
+            <mxGeometry height="120" width="240" x="1270" y="364" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Name="External Email Service" c4Type="Software System" c4Description="Delivers supported notifications and invoices." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-20">
-          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="1280" y="680" as="geometry" />
+        <object placeholders="1" c4Name="Email Service" c4Type="Software System" c4Description="Delivers notification emails and invoice emails." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-20">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#455A64;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#263238;strokeWidth=1.5;metaEdit=1;resizable=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="85" width="220" x="1280" y="740" as="geometry" />
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Manages portfolio and catalog" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-34">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-9">
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-22" edge="1" parent="1" source="bUic_A6vL6TLxTL3dbMj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.565;exitY=1.005;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#000000;strokeWidth=1.5;startSize=14;endSize=14;endArrow=blockThin;endFill=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-15">
+          <mxGeometry relative="1" x="-0.1517" as="geometry">
+            <Array as="points">
+              <mxPoint x="369.5" y="660" />
+              <mxPoint x="862.5" y="660" />
+            </Array>
+            <mxPoint x="920" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-23" connectable="0" parent="bUic_A6vL6TLxTL3dbMj-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=11;fontStyle=1" value="Submits booking requests" vertex="1">
+          <mxGeometry relative="1" x="-0.2448" y="-2" as="geometry">
+            <mxPoint x="176" y="59" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Public Experience" c4Type="Component" c4Technology="Public-facing interface" c4Description="Presents public portfolio, services, packages, business information, inquiry forms, and booking request forms." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="bUic_A6vL6TLxTL3dbMj-3">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;labelBackgroundColor=none;fillColor=#1976D2;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#0D47A1;strokeWidth=2;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="110" width="300" x="200" y="134" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Authentication &amp; Authorization" c4Type="Cross-cutting Application Capability" c4Description="Provides user authentication, access control, and permission enforcement." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="bUic_A6vL6TLxTL3dbMj-5">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#7E57C2;fontColor=#ffffff;align=center;verticalAlign=middle;arcSize=10;strokeColor=#512DA8;metaEdit=1;resizable=1;strokeWidth=2;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="75" width="260" x="435" y="282" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Web Browser" c4Type="Software System" c4Description="Provides browser-based access to the application&#39;s interfaces." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="bUic_A6vL6TLxTL3dbMj-6">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#455A64;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#263238;strokeWidth=1.5;metaEdit=1;resizable=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="85" width="220" x="1280" y="197" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="File / Image Storage" c4Type="Software System" c4Description="Stores and retrieves uploaded files and images." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="bUic_A6vL6TLxTL3dbMj-7">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#455A64;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#263238;strokeWidth=1.5;metaEdit=1;resizable=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="85" width="220" x="1280" y="570" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="External Payment Channels" c4Description="Represents external payment methods such as cash and bank transfer." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="bUic_A6vL6TLxTL3dbMj-8">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;labelBackgroundColor=none;fillColor=#455A64;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#263238;strokeWidth=1.5;metaEdit=1;resizable=1;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="85" width="220" x="1280" y="912" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-12" edge="1" parent="1" source="bUic_A6vL6TLxTL3dbMj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=1.5;strokeColor=#000000;exitX=0.1;exitY=0.991;exitDx=0;exitDy=0;exitPerimeter=0;endArrow=blockThin;endFill=1;startSize=14;endSize=14;jumpSize=16;">
+          <mxGeometry relative="1" x="-0.1201" as="geometry">
+            <mxPoint x="230.25" y="260" as="sourcePoint" />
+            <mxPoint x="230" y="456.67" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-13" connectable="0" parent="bUic_A6vL6TLxTL3dbMj-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=11;fontStyle=1;rotation=270;" value="Views published portfolio" vertex="1">
+          <mxGeometry relative="1" x="0.687" y="-4" as="geometry">
+            <mxPoint x="2" y="-83" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-14" edge="1" parent="1" source="bUic_A6vL6TLxTL3dbMj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;strokeWidth=1.5;startSize=14;endSize=14;endArrow=blockThin;endFill=1;exitX=0.627;exitY=0.992;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-10">
+          <mxGeometry relative="1" x="-0.4304" as="geometry">
+            <mxPoint x="400" y="560" as="sourcePoint" />
+            <mxPoint x="565" y="452" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-15" connectable="0" parent="bUic_A6vL6TLxTL3dbMj-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=10;rotation=270;fontStyle=1" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Views services and packages&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.4681" as="geometry">
+            <mxPoint x="-1" y="47" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-16" edge="1" parent="1" source="bUic_A6vL6TLxTL3dbMj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.708;exitY=0.992;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#000000;strokeWidth=1.5;startSize=14;endSize=14;endArrow=blockThin;endFill=1;jumpStyle=none;" target="qdMj3zv2a6kM0QIaAu3Q-11">
+          <mxGeometry relative="1" x="-0.0904" as="geometry">
+            <Array as="points">
+              <mxPoint x="412.4" y="400" />
+              <mxPoint x="862.5" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-17" connectable="0" parent="bUic_A6vL6TLxTL3dbMj-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=11;fontStyle=1" value="Views public business information" vertex="1">
+          <mxGeometry relative="1" x="0.3434" as="geometry">
+            <mxPoint x="-142" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-20" edge="1" parent="1" source="bUic_A6vL6TLxTL3dbMj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.511;exitY=1.009;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#000000;strokeWidth=1.5;startSize=14;endSize=14;endArrow=blockThin;endFill=1;jumpSize=16;jumpStyle=none;" target="qdMj3zv2a6kM0QIaAu3Q-14">
+          <mxGeometry relative="1" x="0.0394" as="geometry">
+            <Array as="points">
+              <mxPoint x="353.3" y="724.5" />
+            </Array>
+            <mxPoint x="330" y="300" as="sourcePoint" />
+            <mxPoint x="200" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-21" connectable="0" parent="bUic_A6vL6TLxTL3dbMj-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=11;rotation=270;fontStyle=1" value="Submits inquiries" vertex="1">
+          <mxGeometry relative="1" x="0.1587" y="1" as="geometry">
+            <mxPoint x="-2" y="-153" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="bUic_A6vL6TLxTL3dbMj-26">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fillColor=#e51400;" target="qdMj3zv2a6kM0QIaAu3Q-9">
+            <mxGeometry relative="1" width="240" x="-0.033" as="geometry">
+              <Array as="points">
+                <mxPoint x="540" y="189" />
+                <mxPoint x="540" y="260" />
+                <mxPoint x="267.5" y="260" />
+              </Array>
+              <mxPoint x="800" y="310" as="sourcePoint" />
+              <mxPoint x="1040" y="310" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-27" connectable="0" parent="bUic_A6vL6TLxTL3dbMj-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1;rotation=270;" value="Manages portfolio content" vertex="1">
+          <mxGeometry relative="1" x="-0.6164" y="-1" as="geometry">
+            <mxPoint x="-273" y="121" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="bUic_A6vL6TLxTL3dbMj-28">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.316;exitY=1.002;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.998;entryY=0.381;entryDx=0;entryDy=0;entryPerimeter=0;fillColor=#e51400;" target="qdMj3zv2a6kM0QIaAu3Q-10">
+            <mxGeometry relative="1" width="240" x="-0.0096" as="geometry">
+              <mxPoint x="770" y="300" as="sourcePoint" />
+              <mxPoint x="1010" y="300" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="bUic_A6vL6TLxTL3dbMj-29" connectable="0" parent="bUic_A6vL6TLxTL3dbMj-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=270;fontStyle=1" value="Manages services and packages" vertex="1">
+          <mxGeometry relative="1" x="-0.4389" y="-1" as="geometry">
+            <mxPoint y="57" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="bUic_A6vL6TLxTL3dbMj-33">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.9;exitY=1.009;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.358;entryY=0.004;entryDx=0;entryDy=0;entryPerimeter=0;fillColor=#e51400;" target="qdMj3zv2a6kM0QIaAu3Q-11">
+            <mxGeometry relative="1" width="240" x="-0.136" as="geometry">
+              <mxPoint x="450" y="490" as="sourcePoint" />
+              <mxPoint x="690" y="490" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-3" connectable="0" parent="bUic_A6vL6TLxTL3dbMj-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=270;fontStyle=1" value="Manages business information" vertex="1">
+          <mxGeometry relative="1" x="-0.21" y="3" as="geometry">
+            <mxPoint x="-3" y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-4">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.352;exitY=1.003;exitDx=0;exitDy=0;exitPerimeter=0;">
+            <mxGeometry relative="1" width="240" x="-0.6564" as="geometry">
+              <Array as="points">
+                <mxPoint x="725.6" y="640" />
+                <mxPoint x="264.5" y="640" />
+              </Array>
+              <mxPoint x="735.0999999999999" y="244" as="sourcePoint" />
+              <mxPoint x="264.5" y="697" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-5" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="Reviews and manages inquiries" vertex="1">
+          <mxGeometry relative="1" x="0.344" y="-2" as="geometry">
+            <mxPoint x="68" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-6">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.386;exitY=1.008;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-13">
+            <mxGeometry relative="1" width="240" x="0.1226" as="geometry">
+              <mxPoint x="310" y="540" as="sourcePoint" />
+              <mxPoint x="550" y="540" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-7" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=270;fontStyle=1" value="Manages client records" vertex="1">
+          <mxGeometry relative="1" x="-0.2503" y="3" as="geometry">
+            <mxPoint x="-3" y="-121" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-8">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.519;exitY=1.003;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-15">
+            <mxGeometry relative="1" width="240" x="-0.4331" as="geometry">
+              <mxPoint x="830" y="310" as="sourcePoint" />
+              <mxPoint x="764" y="752" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-9" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=270;fontStyle=1" value="Manages bookings and sessions" vertex="1">
+          <mxGeometry relative="1" x="-0.104" y="4" as="geometry">
+            <mxPoint x="-4" y="41" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-10">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.421;exitY=1.009;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-17">
+            <mxGeometry relative="1" width="240" x="-0.3993" as="geometry">
+              <mxPoint x="960" y="400" as="sourcePoint" />
+              <mxPoint x="746.3" y="710" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-13" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=270;fontStyle=1" value="Views and manages invoices" vertex="1">
+          <mxGeometry relative="1" x="0.4389" y="-1" as="geometry">
+            <mxPoint x="1" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-11">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.465;exitY=1.009;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-16">
             <mxGeometry relative="1" width="240" as="geometry">
-              <mxPoint x="470" y="410" as="sourcePoint" />
-              <mxPoint x="710" y="410" as="targetPoint" />
+              <mxPoint x="827" y="600" as="sourcePoint" />
+              <mxPoint x="1067" y="600" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Checks access permissions" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-35">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.792;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-18">
-            <mxGeometry relative="1" width="240" x="-0.566" as="geometry">
-              <mxPoint as="offset" />
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-12" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=270;strokeColor=#B20000;fontStyle=1" value="Records and confirms payments" vertex="1">
+          <mxGeometry relative="1" x="0.5327" y="2" as="geometry">
+            <mxPoint x="-1" y="-315" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-14">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#B20000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=8;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="bUic_A6vL6TLxTL3dbMj-5">
+            <mxGeometry relative="1" width="240" x="-0.015" as="geometry">
+              <mxPoint x="410" y="310" as="sourcePoint" />
+              <mxPoint x="650" y="310" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-15" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#B20000;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1;rotation=0;" value="Authenticates users" vertex="1">
+          <mxGeometry relative="1" x="-0.6733" as="geometry">
+            <mxPoint x="-32" y="9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-16">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-15" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#336600;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=6;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;elbow=vertical;" target="qdMj3zv2a6kM0QIaAu3Q-10">
+            <mxGeometry relative="1" width="240" x="-0.4082" as="geometry">
               <Array as="points">
-                <mxPoint x="450" y="340" />
-                <mxPoint x="730" y="340" />
-                <mxPoint x="730" y="940" />
+                <mxPoint x="925" y="620" />
+                <mxPoint x="565" y="620" />
               </Array>
-              <mxPoint x="430" y="280" as="sourcePoint" />
-              <mxPoint x="770" y="940" as="targetPoint" />
+              <mxPoint x="880" y="610" as="sourcePoint" />
+              <mxPoint x="750" y="540" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Maintains client information" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-37">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-11">
-            <mxGeometry relative="1" width="240" x="-0.5349" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="380" y="120" />
-                <mxPoint x="920" y="120" />
-              </Array>
-              <mxPoint x="490" y="410" as="sourcePoint" />
-              <mxPoint x="840" y="390" as="targetPoint" />
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-17" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#336600;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="&lt;code&gt;Retrieves selected service and package information&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.7755" y="-1" as="geometry">
+            <mxPoint x="-186" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-18">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-16" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#7E57C2;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=none;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="qdMj3zv2a6kM0QIaAu3Q-15">
+            <mxGeometry relative="1" width="240" x="0.0071" as="geometry">
+              <mxPoint x="590" y="820" as="sourcePoint" />
+              <mxPoint x="830" y="820" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reviews and manages bookings" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-38">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-13">
-            <mxGeometry relative="1" width="240" x="0.5517" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="380" y="600" />
-                <mxPoint x="560" y="600" />
-              </Array>
-              <mxPoint x="380" y="250" as="sourcePoint" />
-              <mxPoint x="540" y="600" as="targetPoint" />
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-19" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontSize,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontColor=#7E57C2;fontSize=10;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;code&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;b&gt;PaymentConfirmed&lt;/b&gt;&lt;/font&gt;&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3786" y="-2" as="geometry">
+            <mxPoint x="-1" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-20">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-16" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#7E57C2;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=none;jumpSize=8;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="qdMj3zv2a6kM0QIaAu3Q-17">
+            <mxGeometry relative="1" width="240" x="-0.2" as="geometry">
+              <mxPoint x="590" y="820" as="sourcePoint" />
+              <mxPoint x="830" y="820" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reviews inquiries" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-39">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.588;exitY=1.008;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-10">
-            <mxGeometry relative="1" width="240" x="0.3022" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="401" y="360" />
-                <mxPoint x="500" y="360" />
-              </Array>
-              <mxPoint x="420" y="490" as="sourcePoint" />
-              <mxPoint x="660" y="490" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Manages sessions" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-40">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.329;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-14">
-            <mxGeometry relative="1" width="240" x="0.591" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="339" y="360" />
-                <mxPoint x="340" y="360" />
-                <mxPoint x="340" y="600" />
-                <mxPoint x="200" y="600" />
-              </Array>
-              <mxPoint x="450" y="440" as="sourcePoint" />
-              <mxPoint x="690" y="440" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Records and confirms payments" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-41">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.871;exitY=0.992;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-15">
-            <mxGeometry relative="1" width="240" x="-0.4537" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="469" y="290" />
-                <mxPoint x="470" y="290" />
-                <mxPoint x="470" y="309" />
-                <mxPoint x="750" y="309" />
-                <mxPoint x="750" y="700" />
-              </Array>
-              <mxPoint x="467" y="260" as="sourcePoint" />
-              <mxPoint x="780" y="700" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Accesses invoice records" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-42">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-8" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.417;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-16">
-            <mxGeometry relative="1" width="240" x="0.628" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="360" y="830" />
-                <mxPoint x="140" y="830" />
-              </Array>
-              <mxPoint x="470" y="450" as="sourcePoint" />
-              <mxPoint x="360" y="710" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Retrieves public content" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-45">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-7" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.125;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-9">
-            <mxGeometry relative="1" width="240" x="-0.3187" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="740" y="100" />
-                <mxPoint x="110" y="100" />
-              </Array>
-              <mxPoint x="420" y="380" as="sourcePoint" />
-              <mxPoint x="60" y="320" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Submits inquiries" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-46">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-7" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.621;exitY=1.008;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-10">
-            <mxGeometry relative="1" width="240" x="0.4755" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="770" y="370" />
-                <mxPoint x="560" y="370" />
-              </Array>
-              <mxPoint x="770" y="280" as="sourcePoint" />
-              <mxPoint x="1130" y="270" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Submits booking requests" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-47">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-7" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.688;exitY=1.008;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.575;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-13">
-            <mxGeometry relative="1" width="240" x="0.6304" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="785" y="600" />
-                <mxPoint x="578" y="600" />
-              </Array>
-              <mxPoint x="530" y="470" as="sourcePoint" />
-              <mxPoint x="570" y="550" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Associates booking with client" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-48">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-13" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.633;entryY=0.975;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-11">
-            <mxGeometry relative="1" width="240" x="0.0991" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="620" y="620" />
-                <mxPoint x="952" y="620" />
-              </Array>
-              <mxPoint x="710" y="620" as="sourcePoint" />
-              <mxPoint x="950" y="620" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Coordinates booking sessions" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-49">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-13" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.142;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-14">
-            <mxGeometry relative="1" width="240" x="0.305" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="474" y="810" />
-                <mxPoint x="140" y="810" />
-              </Array>
-              <mxPoint x="460" y="790" as="sourcePoint" />
-              <mxPoint x="650" y="830" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Uses payment status and balance" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-50">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-13" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0.846;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.621;exitY=0.983;exitDx=0;exitDy=0;exitPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-15">
-            <mxGeometry relative="1" width="240" x="0.4105" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="590" y="810" />
-                <mxPoint x="1003" y="810" />
-              </Array>
-              <mxPoint x="590" y="780" as="sourcePoint" />
-              <mxPoint x="1000" y="810" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Provides payment status and balance" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-51">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-15" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-13">
-            <mxGeometry relative="1" width="240" x="-0.2857" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="980" y="790" />
-                <mxPoint x="620" y="790" />
-              </Array>
-              <mxPoint x="540" y="840" as="sourcePoint" />
-              <mxPoint x="780" y="840" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Triggers invoice generation" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-52">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-15" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-16">
-            <mxGeometry relative="1" width="240" x="-0.3608" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="1060" y="730" />
-                <mxPoint x="1060" y="850" />
-                <mxPoint x="260" y="850" />
-              </Array>
-              <mxPoint x="640" y="850" as="sourcePoint" />
-              <mxPoint x="880" y="850" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Requests invoice delivery" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-53">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-16" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-17">
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-21" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#7E57C2;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=270;strokeColor=#7E57C2;fontStyle=1" value="&lt;code&gt;PaymentConfirmed&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0364" as="geometry">
+            <mxPoint x="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-22">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-15" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#7E57C2;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=none;jumpSize=10;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-18">
             <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="370" y="810" as="sourcePoint" />
+              <mxPoint x="610" y="810" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-23" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#7E57C2;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="&lt;code&gt;BookingConfirmed&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0757" as="geometry">
+            <mxPoint x="268" y="-28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-24">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-17" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#7E57C2;strokeWidth=1.5;endFill=1;strokeColor=#7E57C2;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=none;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-18">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="390" y="700" as="sourcePoint" />
+              <mxPoint x="630" y="700" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-26" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#7E57C2;defaultLabelBackgroundColor=page;labelPadding=0 4;rotation=270;fontStyle=1" value="&lt;code&gt;InvoiceGenerated&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0831" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-27">
+          <mxCell edge="1" parent="1" source="bUic_A6vL6TLxTL3dbMj-6" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#455A64;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="bUic_A6vL6TLxTL3dbMj-3">
+            <mxGeometry relative="1" width="240" x="-0.9106" as="geometry">
               <Array as="points">
-                <mxPoint x="260" y="1040" />
-                <mxPoint x="500" y="1040" />
+                <mxPoint x="1390" y="100" />
+                <mxPoint x="425" y="100" />
               </Array>
-              <mxPoint x="240" y="1030" as="sourcePoint" />
-              <mxPoint x="480" y="1030" as="targetPoint" />
+              <mxPoint x="1150" y="100" as="sourcePoint" />
+              <mxPoint x="1390" y="100" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Requests booking notifications" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-55">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-13" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-17">
-            <mxGeometry relative="1" width="240" x="0.1801" as="geometry">
-              <mxPoint as="offset" />
-              <mxPoint x="510" y="780" as="sourcePoint" />
-              <mxPoint x="520" y="880" as="targetPoint" />
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-29" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#455A64;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="Accesses public pages and submits requests" vertex="1">
+          <mxGeometry relative="1" x="-0.0375" as="geometry">
+            <mxPoint x="281" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-28">
+          <mxCell edge="1" parent="1" source="bUic_A6vL6TLxTL3dbMj-6" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#455A64;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-8">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="750" y="220" as="sourcePoint" />
+              <mxPoint x="990" y="220" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Requests email delivery" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-56">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-17" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-20">
-            <mxGeometry relative="1" width="240" x="0.1698" as="geometry">
-              <mxPoint as="offset" />
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-30" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#455A64;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="&lt;code&gt;Accesses the administration interface&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2729" y="2" as="geometry">
+            <mxPoint x="-62" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-31">
+          <mxCell edge="1" parent="1" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#455A64;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=none;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
+            <mxGeometry relative="1" width="240" x="-0.2023" as="geometry">
+              <mxPoint x="1080" y="323" as="sourcePoint" />
+              <mxPoint x="1360" y="323" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-32" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#455A64;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="&lt;code&gt;Reads and writes application data&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.164" y="1" as="geometry">
+            <mxPoint x="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-33">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-18" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#455A64;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-20">
+            <mxGeometry relative="1" width="240" x="-0.3113" as="geometry">
               <Array as="points">
-                <mxPoint x="620" y="1040" />
-                <mxPoint x="1400" y="1040" />
+                <mxPoint x="205" y="1080" />
+                <mxPoint x="1130" y="1080" />
+                <mxPoint x="1130" y="782.5" />
               </Array>
-              <mxPoint x="540" y="880" as="sourcePoint" />
-              <mxPoint x="1170" y="1040" as="targetPoint" />
+              <mxPoint x="270" y="1050" as="sourcePoint" />
+              <mxPoint x="780" y="830" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reads and writes business data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-59">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-9" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.154;entryY=0.008;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
-            <mxGeometry relative="1" width="240" x="0.5268" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="70" y="460" />
-                <mxPoint x="70" y="70" />
-                <mxPoint x="1317" y="70" />
-              </Array>
-              <mxPoint x="40" y="250" as="sourcePoint" />
-              <mxPoint x="1030" y="60" as="targetPoint" />
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-34" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#455A64;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="&lt;code&gt;Requests email delivery&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2487" as="geometry">
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Type="Relationship" id="ubuADNRbLIf8fb_H1nx5-35">
+          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-9" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1.5;endFill=1;strokeColor=#455A64;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=6;rounded=0;edgeStyle=orthogonalEdgeStyle;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;elbow=vertical;entryX=-0.002;entryY=0.373;entryDx=0;entryDy=0;" target="bUic_A6vL6TLxTL3dbMj-7">
+            <mxGeometry relative="1" width="240" x="0.2238" as="geometry">
+              <mxPoint x="600" y="620" as="sourcePoint" />
+              <mxPoint x="1240" y="620" as="targetPoint" />
             </mxGeometry>
           </mxCell>
         </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reads and writes business data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-60">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-10" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.175;entryY=0.975;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
-            <mxGeometry relative="1" width="240" x="0.6805" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="560" y="560" />
-                <mxPoint x="1322" y="560" />
-              </Array>
-              <mxPoint x="820" y="480" as="sourcePoint" />
-              <mxPoint x="1060" y="480" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reads and writes business data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-61">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-11" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
-            <mxGeometry relative="1" width="240" x="0.0833" as="geometry">
-              <mxPoint as="offset" />
-              <mxPoint x="860" y="540" as="sourcePoint" />
-              <mxPoint x="1100" y="540" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reads and writes business data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-63">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-13" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.538;exitY=0.017;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
-            <mxGeometry relative="1" width="240" x="0.5173" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="569" y="580" />
-                <mxPoint x="1400" y="580" />
-              </Array>
-              <mxPoint x="840" y="540" as="sourcePoint" />
-              <mxPoint x="1080" y="540" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reads and writes business data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-64">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-14" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
-            <mxGeometry relative="1" width="240" x="0.5214" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="60" y="700" />
-                <mxPoint x="60" y="60" />
-                <mxPoint x="1400" y="60" />
-              </Array>
-              <mxPoint x="290" y="520" as="sourcePoint" />
-              <mxPoint x="1410" y="50" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reads and writes business data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-65">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-15" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.771;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
-            <mxGeometry relative="1" width="240" x="-0.0413" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="980" y="600" />
-                <mxPoint x="1465" y="600" />
-              </Array>
-              <mxPoint x="1070" y="680" as="sourcePoint" />
-              <mxPoint x="1230" y="600" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reads and writes business data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-66">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-16" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.808;entryY=0.058;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
-            <mxGeometry relative="1" width="240" x="0.518" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="50" y="940" />
-                <mxPoint x="50" y="50" />
-                <mxPoint x="1474" y="50" />
-              </Array>
-              <mxPoint x="50" y="800" as="sourcePoint" />
-              <mxPoint x="1480" y="60" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
-        <object placeholders="1" c4Type="Relationship" c4Description="Reads and writes business data" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="qdMj3zv2a6kM0QIaAu3Q-67">
-          <mxCell edge="1" parent="1" source="qdMj3zv2a6kM0QIaAu3Q-18" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#000000;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="qdMj3zv2a6kM0QIaAu3Q-19">
-            <mxGeometry relative="1" width="240" x="-0.0556" as="geometry">
-              <mxPoint as="offset" />
-              <Array as="points">
-                <mxPoint x="1130" y="940" />
-                <mxPoint x="1130" y="620" />
-                <mxPoint x="1580" y="620" />
-                <mxPoint x="1580" y="460" />
-              </Array>
-              <mxPoint x="1120" y="700" as="sourcePoint" />
-              <mxPoint x="1360" y="700" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </object>
+        <mxCell id="ubuADNRbLIf8fb_H1nx5-36" connectable="0" parent="ubuADNRbLIf8fb_H1nx5-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;fontColor=#455A64;defaultLabelBackgroundColor=page;labelPadding=0 4;fontStyle=1" value="&lt;code&gt;Stores and retrieves portfolio images&lt;/code&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.225" y="1" as="geometry">
+            <mxPoint x="488" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
