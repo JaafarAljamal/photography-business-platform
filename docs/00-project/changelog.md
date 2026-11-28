@@ -76,14 +76,14 @@ _None._
 - C4 Component Diagram.
 - Strategic Design.
 - Tactical Design.
+- Clean Architecture.
 
 ## In Progress
 
-- Clean Architecture.
+- Database Conceptual Model.
 
 ## Pending
 
-- Database Conceptual Model.
 - Database Logical Model.
 - Database Physical Model.
 - ERD.
