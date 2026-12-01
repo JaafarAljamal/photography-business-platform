@@ -428,31 +428,37 @@ It may cause:
 
 The confirmation of a payment does not itself confirm the booking or generate an invoice. Those are separate business responsibilities.
 
-### 4.3 RefundConfirmed
+### 4.3 RefundProcessed
 
 **Meaning**
 
-A refund associated with a previously confirmed payment has been verified and confirmed.
+A refund associated with a previously confirmed payment has been successfully executed through the relevant external payment channel.
 
 **Triggered By**
 
-Photographer, after verifying that the refund has been carried out through the relevant external payment channel.
+Photographer, after verifying that the refund has been successfully carried out.
 
 **Business Fact**
 
-A refund has been confirmed and must be reflected in the financial position associated with the booking.
+The refund has been processed and its amount must be reflected in the Financial Position associated with the Booking.
 
 **Business Significance**
 
-This event records the financial fact that a refund has been confirmed.
+This event records the financial fact that money has been successfully returned to the Client.
 
-It allows the financial position to be recalculated and enables other contexts to react where necessary.
+It causes Payment Management to recalculate the authoritative Financial Position and allows other contexts to react where necessary.
 
-A refund does not automatically change the booking's lifecycle state. Any resulting booking decision remains the responsibility of Booking Management.
+A processed refund reduces the Booking's Net Amount Paid.
+
+A refund does not automatically change the Booking's lifecycle state. Any resulting Booking decision remains the responsibility of Booking Management.
 
 **Event Scope**
 
-This event is owned by Payment Management and is made available to other contexts when they require the updated financial information or need to react to the refund.
+This event is owned by Payment Management and is published as a cross-context integration event.
+
+Booking Management consumes it to update its non-authoritative `BookingFinancialSnapshot`. Notification Management may consume it to initiate relevant notifications.
+
+Invoice Management does not modify previously generated Invoices in response to this event. It obtains the current authoritative Financial Position from Payment Management whenever it generates a new Invoice.
 
 ---
 
@@ -483,6 +489,12 @@ The invoice represents that individual payment and preserves the relevant financ
 - the individual confirmed payment;
 - the cumulative amount paid;
 - the remaining balance.
+
+Before generating an Invoice, Invoice Management obtains the current authoritative Financial Position from Payment Management through an explicit cross-context interaction.
+
+This ensures that the Cumulative Paid Amount and Remaining Balance reflect all relevant Confirmed Payments and Processed Refunds recorded up to the Invoice issuance time.
+
+Subsequent Payments or Refunds do not retroactively modify an already generated Invoice.
 
 **Business Rule**
 
@@ -519,7 +531,7 @@ The following table summarizes the ownership and communication scope of the iden
 | Booking Management | BookingCompleted | Cross-context, when relevant |
 | Payment Management | PaymentRecorded | Internal |
 | Payment Management | PaymentConfirmed | Cross-context |
-| Payment Management | RefundConfirmed | Cross-context |
+Payment Management | RefundProcessed | Cross-context
 | Invoice Management | InvoiceGenerated | Cross-context, when relevant |
 
 **Notes:**
@@ -650,17 +662,23 @@ Financial Position Recalculated
 Refunds follow a separate flow:
 
 ```text
-Refund Confirmed
+Refund Execution
        |
        v
-RefundConfirmed
+RefundProcessed
        |
        v
 Financial Position Recalculated
        |
-       +---- Booking Management, when relevant
+       +---- Booking Management
+       |          |
+       |          v
+       |   BookingFinancialSnapshot Updated
        |
-       +---- Notification Management, when relevant
+       +---- Notification Management
+                  |
+                  v
+          Relevant Notifications, when applicable
 ```
 
 The financial position is based on confirmed payments and confirmed refunds. Pending or rejected transactions are not included.
@@ -764,19 +782,19 @@ Booking completion requires:
 - all required Photography Sessions to be completed;
 - the remaining booking balance to be zero.
 
-### 8.4 Payment Confirmation vs. Refund Confirmation
+### 8.4 Payment Confirmation vs. Refund Processing
 
 `PaymentConfirmed` records money received and verified.
 
-`RefundConfirmed` records money returned and verified.
+`RefundProcessed` records money returned and verified.
 
 Both events affect the booking's financial position, but they represent different financial facts.
 
-### 8.5 Booking Agreement Termination vs. Refund Confirmation
+### 8.5 Booking Agreement Termination vs. Refund Processing
 
 `BookingAgreementTerminated` records a decision concerning the booking agreement.
 
-`RefundConfirmed` records a financial transaction that has actually been carried out and verified.
+`RefundProcessed` records a financial transaction that has actually been carried out and verified.
 
 Terminating an agreement does not automatically mean that a refund has been issued or confirmed.
 
@@ -842,10 +860,3 @@ The Tactical Design establishes Aggregate boundaries, internal event scope, and 
 This document identifies the significant business events that connect these domain artifacts.
 
 ---
-
-## 11. Change History
-
-| Version | Description |
-|---|---|
-| 1.0 | Identified the initial conceptual Domain Events derived from business requirements and analysis. |
-| 2.0 | Aligned event ownership and scope with the approved Strategic and Tactical Design; added BookingPriceChanged, BookingAgreementTerminated, and RefundConfirmed; clarified internal and cross-context event responsibilities. |

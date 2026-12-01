@@ -187,9 +187,19 @@ An `Inquiry` may be submitted by either a `Visitor` or an existing `Client` and 
 
 Submitting an Inquiry does not create a Client.
 
+
 A Visitor becomes a Client when a Booking Request is submitted.
 
-A `Client` is managed independently and may have multiple Bookings and Inquiries over time.
+When a Booking Request is submitted, the system checks whether an existing Client has the same normalized Email Address and Phone Number.
+
+- If both contact attributes match an existing Client, the existing Client record is reused.
+- If no existing Client matches both attributes, a new Client record is created.
+- A match on Email Address or Phone Number alone is insufficient to reuse an existing Client.
+- Email Address and Phone Number are matching attributes, not independent Client identifiers.
+
+A Client is identified by a unique Client Identifier and is managed independently of Booking.
+
+A Client may have multiple Bookings and Inquiries over time.
 
 ### 6.2 Service Selection
 
@@ -225,45 +235,51 @@ Photography Sessions are managed within the Booking consistency boundary. Their 
 
 `PhotographySessionCompleted` is an internal domain event within Booking Management. It is not a cross-context integration event.
 
-### 6.5 Payments and Financial Position
+### 6.5 Financial Position
 
-A `Payment` represents an individual payment recorded against a Booking.
+Payment Management owns the authoritative Financial Position of each Booking.
 
-A Booking may have multiple Payments, including installment payments.
+The Financial Position is derived from:
 
-Payment Management independently owns payment recording, confirmation, and refund processing.
+- Confirmed Payments associated with the Booking.
+- Processed Refunds associated with those Payments.
+- The Booking's Agreed Total.
 
-A Payment is not part of the Booking Aggregate. It has its own lifecycle and consistency boundary.
+The Financial Position is calculated using the following rules:
 
-The financial position of a Booking is derived by Payment Management from its confirmed payments and confirmed refunds.
+- **Net Amount Paid** = Total Confirmed Payments − Total Processed Refunds.
+- **Remaining Balance** = Agreed Total − Net Amount Paid.
 
-The financial calculation is based on:
+Only confirmed payments and successfully processed refunds are included in these calculations. Recorded but unconfirmed payments are excluded.
 
-- Net Amount Paid = Confirmed Payments − Confirmed Refunds
-- Remaining Balance = Agreed Total − Net Amount Paid
+A Refund represents an amount that has been successfully returned. A refund request that has not been executed does not affect the Financial Position.
 
-Pending or rejected payments are not included in the calculation.
+Booking Management maintains a `BookingFinancialSnapshot` containing the relevant financial information received from Payment Management. This snapshot is non-authoritative and must not be used as the source of truth for financial calculations.
 
-Booking Management receives the relevant financial facts and maintains a `BookingFinancialSnapshot` for evaluating its own lifecycle rules.
+The Financial Position remains authoritative in Payment Management and is recalculated whenever a relevant payment or refund is confirmed or processed.
 
-The snapshot is not the authoritative financial record and does not make Payment part of the Booking Aggregate.
+### 6.6 Invoice
 
-### 6.6 Invoices
+Invoice Management generates one Invoice for each individually confirmed Payment.
 
-An `Invoice` is generated for each individually confirmed Payment.
+Each Invoice:
 
-Each Invoice is associated with exactly one Payment and its corresponding Client.
+- Is associated with exactly one Booking and one confirmed Payment.
+- Represents the specific confirmed Payment for which it was generated.
+- Preserves the relevant financial information as it stood at the time of issuance, including:
+  - **Payment Amount:** The gross amount of the specific confirmed Payment represented by the Invoice.
+  - **Cumulative Paid Amount:** The net amount paid for the Booking up to the Invoice issuance time, calculated as total confirmed Payments minus total processed Refunds.
+  - **Remaining Balance:** The Booking's Agreed Total minus the Cumulative Paid Amount at the time of issuance.
 
-An Invoice preserves the financial information applicable at the time of generation, including:
+The Payment Amount remains the original amount of the represented Payment and is not reduced by subsequent Refunds.
 
-- The individual confirmed payment
-- Cumulative confirmed payments
-- Confirmed refunds where applicable
-- Remaining balance
+The Cumulative Paid Amount and Remaining Balance reflect all relevant confirmed Payments and processed Refunds recorded up to the Invoice issuance time.
 
-Invoice generation is independent of whether the Booking has been fully paid.
+An Invoice preserves these values as historical financial information. Subsequent Payments or Refunds must not retroactively modify an already issued Invoice.
 
-Generating an Invoice and delivering it to the Client are separate activities. Successful generation does not imply successful email delivery.
+Invoice generation is independent of full settlement. An Invoice may be generated for an individual confirmed Payment even when the Booking has an outstanding balance.
+
+Invoice generation and Invoice delivery are separate responsibilities.
 
 ### 6.7 Portfolio
 
@@ -339,11 +355,15 @@ Each Payment has its own lifecycle and consistency boundary.
 
 A Payment may contain one or more associated Refund Entities. A Refund is not a separate Aggregate Root.
 
+Each Refund represents an amount that has been successfully returned to the Client. A Refund is recorded as part of the Payment Aggregate when the refund has been executed.
+
+A Refund reduces the Booking's Net Amount Paid and must comply with the Booking-level refund limit: the total processed Refunds across all Payments of a Booking must not exceed the total Confirmed Payments for that Booking.
+
 Payment Management owns the authoritative payment and refund records.
 
 ### 7.3 Financial Position
 
-The `Financial Position` is a calculated projection derived from confirmed payments and confirmed refunds.
+The `Financial Position` is a calculated projection derived from confirmed payments and processed Refunds.
 
 It is not an Aggregate Root.
 
@@ -493,7 +513,11 @@ Payments, Invoices, Clients, and service catalog definitions have independent Ag
 
 A Client may exist without an active Booking and may have multiple Bookings over time.
 
-Submitting an Inquiry does not create a Client. A Visitor becomes a Client when submitting a Booking Request.
+A Visitor becomes a Client when submitting a Booking Request. The system reuses an existing Client only when both normalized Email Address and Phone Number match. Otherwise, a new Client record is created.
+
+Neither Email Address nor Phone Number independently identifies a Client.
+
+Submitting an Inquiry does not create a Client. An Inquiry may be submitted by a Visitor or an existing Client.
 
 ### 9.3 Inquiry Independence
 
@@ -509,9 +533,15 @@ The Booking Aggregate manages the request and its progression through approval, 
 
 ### 9.5 Payment and Booking Relationship
 
-Payment Management owns Payment Aggregates and the authoritative financial records.
+Payment Management owns Payment Aggregates, Refund records, and the authoritative Financial Position.
 
-Booking Management does not directly modify Payment records. It receives financial information through cross-context integration and maintains its own Booking Financial Snapshot.
+The Financial Position is calculated from the Booking's Agreed Total, all Confirmed Payments, and all Processed Refunds associated with those Payments.
+
+The Net Amount Paid represents the total Confirmed Payments minus the total Processed Refunds. The Remaining Balance represents the Agreed Total minus the Net Amount Paid.
+
+Booking Management does not directly modify Payment or Refund records. It receives relevant financial information through cross-context integration and maintains its own `BookingFinancialSnapshot`.
+
+The Booking Financial Snapshot is non-authoritative and must remain consistent with the financial facts received from Payment Management.
 
 This separation preserves the independent consistency boundaries of Booking and Payment Management.
 
@@ -578,10 +608,3 @@ This document should remain focused on business concepts, relationships, and con
 - `04-design/database/01-conceptual-model.md`
 
 ---
-
-## 11. Change History
-
-| Version | Description |
-|---|---|
-| 1.0 | Initial conceptual domain model |
-| 2.0 | Aligned domain concepts, Aggregate Roots, consistency boundaries, and cross-context ownership with the approved Strategic and Tactical Design |
