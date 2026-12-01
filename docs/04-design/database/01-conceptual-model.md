@@ -148,8 +148,9 @@ Payment Management is the authoritative owner of payment records and payment con
 **Ownership:**
 
 - Client records.
-- Client contact information and communication details.
+- Client identity and contact information.
 - Client-related information maintained independently of individual bookings.
+- Client identity matching information used to identify existing clients during booking requests.
 
 **References and dependencies:**
 
@@ -157,6 +158,8 @@ Payment Management is the authoritative owner of payment records and payment con
 - Other contextual information required by client-related workflows.
 
 Client Management owns client identity and client master information. Other contexts must not independently modify or maintain competing authoritative client records.
+
+Client identity is established through a unique Client Identifier. Normalized email address and phone number are used together to identify an existing client during a Booking Request.
 
 ### 3.4 Services & Packages
 
@@ -268,7 +271,7 @@ Notification Management owns notification processing and tracking. It does not o
 | Inquiry Management | Inquiry records, submitted inquiry details, and inquiry lifecycle |
 | Portfolio Management | Portfolio content, organization, and publication information |
 | Business Information | Business profile and public business information |
-| Notification Management | Notification records, delivery tracking, and processing information |
+| Notification Management | Notification records, notification delivery attempts, delivery tracking, and processing information |
 
 This ownership definition establishes the authoritative source for each category of business information. It does not prescribe database tables, physical storage boundaries, or direct database relationships between Bounded Contexts.
 
@@ -312,9 +315,13 @@ Booking financial snapshot and other booking-specific representations remain par
 
 **Additional conceptual information:**
 
-- Financial Position represents the authoritative financial view derived from confirmed payments, refunds, and relevant booking financial information.
+- Financial Position represents the authoritative financial view derived from Confirmed Payments, processed Refunds, and the agreed booking total.
+- Net Amount Paid represents the cumulative amount of Confirmed Payments minus the cumulative amount of processed Refunds.
+- Remaining Balance represents the agreed booking total minus the Net Amount Paid.
 
-- Financial Position is a derived representation owned by Payment Management. It is not treated as an independent transactional business entity in this conceptual model.
+Financial Position is a derived representation owned by Payment Management. It is not treated as an independent transactional business entity in this conceptual model.
+
+A Refund represents an amount that has been successfully returned. Its financial effect is included in the Financial Position when the refund is processed.
 
 ### 4.3 Client Management
 
@@ -339,7 +346,15 @@ The composition of a Package is represented as a business relationship between P
 |---|---|
 | Invoice | Represents an issued financial document associated with an individually confirmed payment and its related booking. |
 
-Invoice details, including the payment information and cumulative financial figures represented on the invoice, are part of the historical invoice record and do not require separate conceptual entities at this stage.
+Invoice details, including the individual payment amount, cumulative net amount paid, and remaining balance, are part of the historical invoice record.
+
+The individual Payment Amount represents the gross amount of the confirmed payment associated with the Invoice.
+
+The Cumulative Paid Amount represents the Net Amount Paid for the associated Booking at the time the Invoice is issued, after accounting for all processed Refunds up to that point.
+
+The Remaining Balance represents the agreed booking total minus the Cumulative Paid Amount at the time of issuance.
+
+These financial values are preserved as historical information and must not be retroactively changed by subsequent payments or refunds.
 
 ### 4.6 Inquiry Management
 
@@ -371,8 +386,9 @@ Contact details, location, and operating information are attributes or component
 | Conceptual Entity | Description |
 |---|---|
 | Notification | Represents a notification generated in response to a relevant business event or application workflow, including its recipient and delivery lifecycle. |
+| Notification Delivery Attempt | Represents an individual attempt to deliver a Notification through a delivery channel, including its outcome and relevant delivery information. |
 
-Notification content, delivery attempts, and delivery status are information associated with Notification. They are not identified as independent conceptual business entities at this stage.
+Notification content and overall delivery status are information associated with Notification. Individual delivery attempts are represented by Notification Delivery Attempt because each attempt has its own identity, outcome, and relevant delivery information.
 
 ### 4.10 Conceptual Entity Inventory
 
@@ -388,7 +404,7 @@ The following inventory consolidates the entities identified across the nine Bou
 | Inquiry Management | Inquiry |
 | Portfolio Management | Portfolio Item, Portfolio Category |
 | Business Information | Business Profile |
-| Notification Management | Notification |
+| Notification Management | Notification, Notification Delivery Attempt |
 
 This inventory establishes the initial set of conceptual entities for relationship modeling.
 
@@ -464,6 +480,9 @@ The conceptual model distinguishes the selection of a Package from the Services 
 - The total amount refunded across all Payments associated with a Booking must not exceed the cumulative amount of Confirmed Payments for that Booking.
 - Payments that have been recorded but not confirmed are excluded from the refund limit calculation.
 - The refund limit is evaluated at the Booking financial level, rather than independently against each Payment.
+- A Refund affects the authoritative Financial Position when it is successfully processed.
+- The Net Amount Paid is calculated by subtracting all processed Refunds from all Confirmed Payments associated with the Booking.
+- The refund limit is evaluated against the cumulative amount of Confirmed Payments, not against the current Net Amount Paid.
 
 ### 5.4 Invoice Management Relationships
 
@@ -570,13 +589,25 @@ Submitting a Booking Request establishes the client relationship as part of the 
 
 Submitting an Inquiry alone must not create a Client record.
 
-**CC-04 — Historical Agreed Information**
+**CC-04 — Client Identity Matching**
+
+When a Booking Request is submitted, the system must check whether an existing Client has both the same normalized email address and normalized phone number.
+
+If an existing Client matches both values, the Booking Request must be associated with that Client.
+
+If no existing Client matches both values, a new Client must be created.
+
+Matching only the email address or only the phone number is insufficient to identify an existing Client.
+
+The combination of normalized email address and normalized phone number must identify no more than one Client.
+
+**CC-05 — Historical Agreed Information**
 
 A Booking must preserve the relevant service, package, and pricing information agreed at the time of booking.
 
 Changes to current Service or Package definitions must not silently alter the historical terms of an existing Booking.
 
-**CC-05 — Booking Lifecycle Ownership**
+**CC-06 — Booking Lifecycle Ownership**
 
 Booking Management owns the Booking lifecycle and booking confirmation decisions.
 
@@ -584,31 +615,41 @@ Payment confirmation is a separate decision owned by Payment Management and may 
 
 ### 6.2 Payment Constraints
 
-**CC-06 — Payment Association**
+**CC-07 — Payment Association**
 
 Every Payment must be associated with exactly one Booking.
 
 A Booking may have no Payments or multiple Payments.
 
-**CC-07 — Payment Confirmation Ownership**
+**CC-08 — Payment Confirmation Ownership**
 
 Payment Management is the authoritative owner of payment records and payment confirmation decisions.
 
 The existence of a Payment record does not, by itself, mean that the Payment is confirmed or that the Booking is confirmed.
 
-**CC-08 — Refund Association**
-
-Every Refund belongs to exactly one Payment.
-
-Refund records remain within the Payment Aggregate and are managed by Payment Management.
-
 **CC-09 — Financial Information Ownership**
 
-Payment Management owns the authoritative financial position derived from confirmed payments and relevant booking financial information.
+Payment Management owns the authoritative Financial Position derived from Confirmed Payments, processed Refunds, and the agreed booking total.
+
+Net Amount Paid is calculated as:
+
+Net Amount Paid = Total Confirmed Payments - Total Processed Refunds
+
+Remaining Balance is calculated as:
+
+Remaining Balance = Agreed Booking Total - Net Amount Paid
 
 The Booking Financial Snapshot maintained by Booking Management is a context-specific representation and must not be treated as the authoritative payment record or financial position.
 
-**CC-10 — Booking Completion**
+A processed Refund must be reflected in the authoritative Financial Position.
+
+**CC-10 — Refund Effect on Financial Position**
+
+A successfully processed Refund must be reflected in the authoritative Financial Position owned by Payment Management.
+
+The refund limit remains based on the cumulative amount of Confirmed Payments and must not be evaluated against Net Amount Paid.
+
+**CC-11 — Booking Completion**
 
 A Booking is complete only when all required Photography Sessions are completed and the agreed total has been fully paid.
 
@@ -616,23 +657,29 @@ The conceptual model must distinguish session completion from booking completion
 
 ### 6.3 Invoice Constraints
 
-**CC-11 — Invoice and Payment Association**
+**CC-12 — Invoice and Payment Association**
 
 Every Invoice represents exactly one individually confirmed Payment.
 
 A Payment may have no Invoice or at most one Invoice.
 
-**CC-12 — Invoice Generation Timing**
+**CC-13 — Invoice Generation Timing**
 
 Invoice generation is associated with an individually confirmed Payment and does not depend on the Booking being fully paid.
 
-**CC-13 — Invoice Historical Accuracy**
+**CC-14 — Invoice Historical Accuracy**
 
-An Invoice must preserve the payment and cumulative financial information represented when it is issued, including the applicable paid amount and remaining balance.
+An Invoice must preserve the financial information represented when it is issued, including:
 
-Subsequent payments or changes to current business information must not silently alter an issued Invoice's historical contents.
+- The gross amount of the individually confirmed Payment represented by the Invoice.
+- The cumulative Net Amount Paid for the associated Booking at the time of issuance.
+- The Remaining Balance at the time of issuance.
 
-**CC-14 — Invoice Ownership**
+The Cumulative Paid Amount must account for all Confirmed Payments and processed Refunds recorded up to the Invoice issuance time.
+
+Subsequent payments or refunds must not retroactively alter an issued Invoice's historical financial information.
+
+**CC-15 — Invoice Ownership**
 
 Invoice Management owns Invoice records, their issuance, and their lifecycle.
 
@@ -640,19 +687,19 @@ It does not own Payment records or determine whether a Payment has been confirme
 
 ### 6.4 Service and Package Constraints
 
-**CC-15 — Package Composition**
+**CC-16 — Package Composition**
 
 Every Package must contain at least one Service.
 
 A Service may be offered independently and may be included in multiple Packages.
 
-**CC-16 — Historical Selection**
+**CC-17 — Historical Selection**
 
 Booking Management preserves the agreed Service and Package information for each Booking.
 
 Services & Packages remains the authoritative owner of current Service and Package definitions and pricing.
 
-**CC-17 — Independent and Repeated Selections**
+**CC-18 — Independent and Repeated Selections**
 
 A Booking may contain multiple independent selections of the same Service or Package.
 
@@ -660,7 +707,7 @@ The same Service may be selected directly and may also be included through one o
 
 Each selection must remain independently identifiable and preserve its relevant agreed information.
 
-**CC-18 — Booking Service or Package Selection Requirement**
+**CC-19 — Booking Service or Package Selection Requirement**
 
 Every Booking must contain at least one Booking Service Selection or Booking Package Selection.
 
@@ -670,13 +717,13 @@ This requirement is independent of the requirement to contain at least one Photo
 
 ### 6.5 Inquiry Constraints
 
-**CC-19 — Inquiry Independence**
+**CC-20 — Inquiry Independence**
 
 An Inquiry is an independent business record.
 
 Creating an Inquiry does not require or imply the existence of a Client or Booking.
 
-**CC-20 — Inquiry Data Ownership**
+**CC-21 — Inquiry Data Ownership**
 
 Inquiry Management owns the submitted inquiry content and contact details maintained as part of the Inquiry.
 
@@ -684,13 +731,13 @@ The presence of contact details in an Inquiry does not transfer ownership of tho
 
 ### 6.6 Portfolio Constraints
 
-**CC-21 — Portfolio Organization**
+**CC-22 — Portfolio Organization**
 
 Portfolio Items may be associated with zero or more Portfolio Categories.
 
 A Portfolio Category may organize zero or more Portfolio Items.
 
-**CC-22 — Media Storage Responsibility**
+**CC-23 — Media Storage Responsibility**
 
 Portfolio Management owns portfolio content and its presentation-related information.
 
@@ -698,13 +745,13 @@ The actual media files are stored and managed by the external File/Image Storage
 
 ### 6.7 Notification Constraints
 
-**CC-23 — Notification Ownership**
+**CC-24 — Notification Ownership**
 
 Notification Management owns Notification records and their processing and delivery lifecycle.
 
 It does not own the business records that cause notifications to be generated.
 
-**CC-24 — Cross-Context Information**
+**CC-25 — Cross-Context Information**
 
 Notification processing must use information received through explicit integration contracts.
 
@@ -712,25 +759,25 @@ Maintaining contextual references to originating business records does not trans
 
 ### 6.8 Cross-Context and Modeling Constraints
 
-**CC-25 — Bounded Context Ownership**
+**CC-26 — Bounded Context Ownership**
 
 Each category of authoritative business information must have one owning Bounded Context.
 
 Other contexts may consume information or maintain purpose-specific representations without becoming authoritative owners of the original information.
 
-**CC-26 — Aggregate Boundaries**
+**CC-27 — Aggregate Boundaries**
 
 Conceptual relationships must not violate the Aggregate boundaries established in Tactical Design.
 
 Booking and its Photography Sessions remain within the Booking Aggregate. Payment and its Refunds remain within the Payment Aggregate. Invoice remains an independent Aggregate.
 
-**CC-27 — Explicit Integration**
+**CC-28 — Explicit Integration**
 
 Cross-context information exchange must use explicit contracts and integration mechanisms.
 
 The conceptual model does not imply direct access to another Bounded Context's internal data structures.
 
-**CC-28 — Conceptual and Physical Separation**
+**CC-29 — Conceptual and Physical Separation**
 
 The constraints in this section express business meaning.
 
@@ -790,6 +837,85 @@ The completed session's historical scheduling information must remain preserved.
 
 These clarified rules replace the corresponding unresolved assumptions recorded in the previous version of this section.
 
+**CR-08 — Client Identity Matching**
+
+When a Booking Request is submitted, the system must identify an existing Client by matching both the normalized email address and normalized phone number.
+
+If both values match an existing Client, that Client must be reused.
+
+If no existing Client matches both values, a new Client must be created.
+
+Matching only one of these values is insufficient. The combination of normalized email address and normalized phone number must identify no more than one Client.
+
+Email addresses must be normalized by trimming surrounding whitespace and applying case-insensitive comparison.
+
+Phone numbers must be normalized into a consistent international format before comparison.
+
+**CR-09 — Refund Effect on Financial Position and Invoices**
+
+A Refund represents an amount that has been successfully returned and must affect the authoritative Financial Position when processed.
+
+Net Amount Paid is calculated as the total Confirmed Payments associated with a Booking minus the total processed Refunds associated with those Payments.
+
+Remaining Balance is calculated as the agreed booking total minus the Net Amount Paid.
+
+The refund limit remains based on the cumulative amount of Confirmed Payments and must not exceed that amount.
+
+An Invoice represents one individually confirmed Payment. Its Payment Amount records the gross amount of that Payment.
+
+Its Cumulative Paid Amount records the Net Amount Paid for the Booking at the time of Invoice issuance, after accounting for all processed Refunds up to that time.
+
+Its Remaining Balance records the outstanding amount at that same point in time.
+
+A Refund processed after an Invoice has been issued must update the current Financial Position but must not retroactively modify the issued Invoice.
+
 ---
 
+## Appendix A — Enumerations and Currency Rule
 
+### A.1 Booking Status
+
+The Booking Status enumeration contains the following values:
+
+- `Submitted`
+- `AdditionalInformationRequested`
+- `Approved`
+- `Confirmed`
+- `InProgress`
+- `Completed`
+- `Rejected`
+- `Cancelled`
+- `Terminated`
+
+`Completed`, `Rejected`, `Cancelled`, and `Terminated` are terminal states under normal business operations.
+
+The business meaning and permitted transitions of these states are defined in `docs/02-analysis/03-booking-lifecycle.md`.
+
+### A.2 Photography Session Status
+
+The Photography Session Status enumeration contains the following values:
+
+- `Scheduled`
+- `InProgress`
+- `Completed`
+
+A Photography Session begins in `Scheduled` and transitions to `InProgress` when the photographer starts the session. It transitions to `Completed` when the session is completed.
+
+The permitted transitions are:
+
+| Current Status | Trigger | Next Status |
+|---|---|---|
+| Scheduled | Photography Session started | InProgress |
+| InProgress | Photography Session completed | Completed |
+
+`Completed` is a terminal state under normal business operations.
+
+A Booking may be `Terminated` while one or more of its Photography Sessions remain incomplete. Terminating a Booking does not, by itself, mark those sessions as `Completed`.
+
+### A.3 Currency Rule
+
+All monetary amounts associated with a Booking, its Payments, Refunds, Financial Position, and Invoices must use the same explicitly agreed currency.
+
+The currency is established as part of the agreed Booking terms. Currency conversion is outside the scope of Version 1.0 and must not be inferred from the photographer’s or Client’s location.
+
+---

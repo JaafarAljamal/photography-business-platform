@@ -78,14 +78,14 @@ _None._
 - Tactical Design.
 - Clean Architecture.
 - Database Conceptual Model.
+- Database Logical Model.
 
 ## In Progress
 
-- Database Logical Model.
+- Database Physical Model.
 
 ## Pending
 
-- Database Physical Model.
 - ERD.
 - Database Indexes.
 - Database Constraints.
