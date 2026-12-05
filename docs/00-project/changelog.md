@@ -79,14 +79,14 @@ _None._
 - Clean Architecture.
 - Database Conceptual Model.
 - Database Logical Model.
+- Database Physical Model.
 
 ## In Progress
 
-- Database Physical Model.
+- ERD.
 
 ## Pending
 
-- ERD.
 - Database Indexes.
 - Database Constraints.
 - Database Naming Conventions.
