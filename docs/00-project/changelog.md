@@ -80,14 +80,15 @@ _None._
 - Database Conceptual Model.
 - Database Logical Model.
 - Database Physical Model.
+- ERD.
 
 ## In Progress
 
-- ERD.
+- Database Indexes.
 
 ## Pending
 
-- Database Indexes.
+
 - Database Constraints.
 - Database Naming Conventions.
 - Database Migration Strategy.
