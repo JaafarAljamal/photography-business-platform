@@ -81,15 +81,14 @@ _None._
 - Database Logical Model.
 - Database Physical Model.
 - ERD.
+- Database Indexes.
 
 ## In Progress
 
-- Database Indexes.
+- Database Constraints.
 
 ## Pending
 
-
-- Database Constraints.
 - Database Naming Conventions.
 - Database Migration Strategy.
 - API Design.
